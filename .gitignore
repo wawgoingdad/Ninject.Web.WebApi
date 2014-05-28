@@ -15,3 +15,5 @@ _ReSharper.Ninject.Web.WebApi
 /lib/Ninject.Extensions.NamedScope/*/**
 /lib/Ninject.Extensions.ContextPreservation/*.zip
 /lib/Ninject.Extensions.ContextPreservation/*/**
+config.bat
+node_modules
